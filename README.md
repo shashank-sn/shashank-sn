@@ -1,41 +1,23 @@
-<p align="center"><img src="assets/hero.svg" width="100%" alt="shashank sn: 150+ companies, 100+ talks, 13 companies built, 2 exits"/></p>
+<p align="center">
+  <a href="https://shashanksn.xyz">
+    <img src="assets/letter-hero.svg" width="100%" alt="well, hello. i'm shashank - writing to you from chennai across brand, design, and product." />
+  </a>
+</p>
 
-i didn't set out to become a brand strategist. i set out to build things.
+writing to you from chennai.
 
-so i built. a coffee brand called **el mejor**, which i scaled and sold. [**happy beginnings**](http://happybeginnings.in), india's first digital wedding invite service. a daily newsletter called [**the stupidpreneur**](https://stupidpreneur.beehiiv.com), which i also sold. **two paise club**, to get people reading non-fiction so they could upskill.
+i work across *brand, design, and product development* as a single craft. most good products stall silently because of a compression problem: deep conviction sits trapped inside slack and founder brains while nothing obvious shows up on the front door. a stranger opens your site, fails to grasp who it is for in five seconds, and closes the tab without filing a complaint.
 
-<p align="center"><img src="assets/builds.svg" width="100%" alt="the things i built: el mejor coffee (sold), happy beginnings, the stupidpreneur (sold), two paise club"/></p>
+over thirteen ventures and advising 150+ teams, i learned that a brand living only inside a slide deck is just an expensive proposal. at [happy beginnings](https://happybeginnings.in), cutting rough paper mockups while watching cricket replaced fake luxury samples overnight. at [guvi](https://www.guvi.in), we skipped slogan wars and proved vernacular coding by earning [two guinness world records](https://shashanksn.xyz/thoughts/proof-over-ad-spend/). whether earning repeat trust on rung two by protecting the buyer first, or exiting [el mejor coffee](https://shashanksn.xyz/thoughts/el-mejor-coffee/) early enough to recognize caution disguised as strategy, proof always beats noise.
 
-somewhere in there i noticed a pattern. the product rarely decided who won. the brand did. two things could be equally good, and people would still pick one, remember it, and come back to it. i wanted to know why.
+ai pushed the cost of fluent paragraphs and polished mockups to zero. when competence is free, judgment and unmistakable voice are the only moat left. that is why we built [ellora](https://getellora.com) inside claude, chatgpt, and cursor, alongside [say about us](https://sayabout.us), [brandeey](https://brandeey.com), and open-source tools like [stand-the-fuck-out](https://github.com/shashank-sn/stand-the-fuck-out), [position-cli](https://github.com/shashank-sn/position-cli), [organisation.md](https://github.com/shashank-sn/organisation.md), and [workflows](https://github.com/shashank-sn/workflows).
 
-<p align="center"><img src="assets/choose.svg" width="100%" alt="two identical jars, and people still pick one"/></p>
+my pacing comes straight from sport: stephen curry's off-ball gravity creating shots before touching the ball, failing to copy sachin tendulkar, and watching rohit sharma borrow an extra half-beat on a 145 km/h pull shot, which feels identical to cutting three bloated paragraphs off a page. off the clock, give me dindigul biriyani and crispy chicken.
 
-i chased that question at [**guvi hcl**](https://www.guvi.in), where i led brand for a year. one of the youngest heads of brand in india at the time, and we set a guinness record while i was there. guvi hcl is not a startup, so every brand call had to survive committees and still land with real people. that's where i learned that a brand that only works in a deck isn't a brand. it's a proposal.
+read the full letter at [shashanksn.xyz](https://shashanksn.xyz), [the stupid corner](https://shashanksn.xyz/thoughts/), or write at [human@shashanksn.xyz](mailto:human@shashanksn.xyz).
 
-<p align="center"><img src="assets/deck.svg" width="100%" alt="a committee approves the brand slide, then a real customer asks: so what do you actually do?"/></p>
-
-now i chase it fractionally, a few companies at a time. positioning, brand decisions, the calls that decide whether your marketing spend compounds or bleeds. seven years and 150+ companies in, i put what i know into [**brandeey**](http://brandeey.com), so you don't have to hire me to use it.
-
-then ai showed up and started sanding every founder's voice down to the same texture. people with a real voice were shipping posts that read like a press release written by a committee. so i built [**ellora**](https://getellora.com). it lives inside chatgpt, claude and the other apps your team already writes in. it learns how your brand sounds, then fixes each draft before anyone has to. this readme went through it too.
-
-<p align="center"><img src="assets/ellora.svg" width="100%" alt="ellora marks the ai tells in a draft and hands it back in your voice"/></p>
-
-ellora fixes the words. the rest of my work is less glamorous. most of it is turning a messy job into a process that runs the same way twice. i write down the steps, add a gate where things usually go wrong, and keep the evidence. the job changes. the habit doesn't.
-
-the processes that hold up in real work go into [**workflows**](https://github.com/shashank-sn/workflows). each one is a post with the exact steps, plus an agent skill you can install in claude code or any other agent. so you get the process without having to hire me for it either.
-
-<p align="center"><a href="https://github.com/shashank-sn/workflows"><img src="assets/workflows.svg" width="100%" alt="workflows: write down the steps, gate where it breaks, keep the evidence. install them in claude code with /plugin marketplace add shashank-sn/workflows"/></a></p>
-
-a few to start with:
-
-- [most coding-agent failures are skipped stages](https://github.com/shashank-sn/workflows/tree/main/build/delivery-loop)
-- [stop telling writers to match the voice. measure it.](https://github.com/shashank-sn/workflows/tree/main/write/voice-profile)
-- [the fastest way to fake progress is to change the measurement](https://github.com/shashank-sn/workflows/tree/main/research/measurement-protocol)
-
-right now i'm also building [**sayabout.us**](http://sayabout.us) with my co-founders, a testimonial tool. it's the same question again, only this time your customers answer it.
-
-i've given 100+ talks, and i think out loud on [**x**](http://x.com/istupidpreneur) more than i probably should.
-
-so if you built something good and people still pick the other one, [come talk to me](http://x.com/istupidpreneur).
-
-<p align="center"><a href="http://x.com/istupidpreneur"><img src="assets/x.svg" width="100%" alt="send shashank a dm on x: @istupidpreneur"/></a></p>
+<p align="center">
+  <a href="https://shashanksn.xyz">
+    <img src="assets/letter-signoff.svg" width="100%" alt="one surface, proof over noise, human voice compounds - handwritten signature and links to shashanksn.xyz" />
+  </a>
+</p>
