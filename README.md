@@ -1,8 +1,4 @@
-<p align="center">
-  <a href="https://shashanksn.xyz">
-    <img src="assets/letter-hero.svg" width="100%" alt="well, hello. i'm shashank - writing to you from chennai across brand, design, and product." />
-  </a>
-</p>
+wwweeeellllll heeeeelllloooo! i'm shashank
 
 writing to you from chennai.
 
@@ -15,9 +11,5 @@ ai pushed the cost of fluent paragraphs and polished mockups to zero. when compe
 my pacing comes straight from sport: stephen curry's off-ball gravity creating shots before touching the ball, failing to copy sachin tendulkar, and watching rohit sharma borrow an extra half-beat on a 145 km/h pull shot, which feels identical to cutting three bloated paragraphs off a page. off the clock, give me dindigul biriyani and crispy chicken.
 
 read the full letter at [shashanksn.xyz](https://shashanksn.xyz), [the stupid corner](https://shashanksn.xyz/thoughts/), or write at [human@shashanksn.xyz](mailto:human@shashanksn.xyz).
-
-<p align="center">
-  <a href="https://shashanksn.xyz">
-    <img src="assets/letter-signoff.svg" width="100%" alt="one surface, proof over noise, human voice compounds - handwritten signature and links to shashanksn.xyz" />
   </a>
 </p>
