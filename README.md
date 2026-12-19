@@ -1,6 +1,4 @@
-wwweeeellllll heeeeelllloooo! i'm shashank
-
-writing to you from chennai.
+wwweeeellllll heeeeelllloooo! i'm shashank, writing to you from chennai.
 
 i work across *brand, design, and product development* as a single craft. most good products stall silently because of a compression problem: deep conviction sits trapped inside slack and founder brains while nothing obvious shows up on the front door. a stranger opens your site, fails to grasp who it is for in five seconds, and closes the tab without filing a complaint.
 
